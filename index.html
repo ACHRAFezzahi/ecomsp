@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportKicks</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo"><i class="fa-solid fa-shoe-prints"></i> Sport<span>Kicks</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#features">Why Us</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="cart-icon" id="cartBtn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cartCount">0</span>
+                </div>
+                <div class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Step Into <span class="highlight">Ultimate Style</span></h1>
+            <p>Discover the latest drops and timeless classics from Nike, Adidas, and New Balance. Authenticity guaranteed.</p>
+            <a href="#shop" class="btn">Shop Collection</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/378d0415-efa0-4571-837e-bd559dcd6232/W+NIKE+P-6000.png" alt="Nike P-6000 sneaker">
+        </div>
+    </section>
+
+    <!-- Shop / Products Section -->
+    <section id="shop" class="shop-section">
+        <div class="section-title">
+            <h2>Featured Sneakers</h2>
+            <p>Filter by your favorite brand</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="Nike">Nike</button>
+            <button class="filter-btn" data-filter="Adidas">Adidas</button>
+            <button class="filter-btn" data-filter="New Balance">New Balance</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="productGrid">
+            <!-- Dynamically populated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="features" class="features-section">
+        <div class="feature-box">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>100% Authentic</h3>
+            <p>Sourced directly from verified brand partners.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>Fast Shipping</h3>
+            <p>Global express delivery straight to your doorstep.</p>
+        </div>
+        <div class="feature-box">
+            <i class="fa-solid fa-rotate-left"></i>
+            <h3>Easy Returns</h3>
+            <p>Hassle-free 30-day exchange and return policy.</p>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Shopping Cart</h3>
+            <button id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalPrice">$0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h3>sport<span>kicks</span></h3>
+            <p>Your premier destination for premium footwear. Elevate your sneaker game today.</p>
+            <div class="social-icons">
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+               vvvv          
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://tiktok.com" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 SportKicks. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script JS -->
+    <script src="script.js"></script>
+</body>
+</html>
